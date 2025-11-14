@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Confirmation</title>
+</head>
+<body>
+  <h2>User Confirmation Status</h2>
+  <button onclick="confirmUser()">Click to Start Confirmation</button>
+  <p id="status"></p>
+
+  <script>
+    function confirmUser() {
+      let ready = confirm("Are you ready?");
+      document.getElementById("status").innerText = " GET READY!!!  ";
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</body>
+</html>
